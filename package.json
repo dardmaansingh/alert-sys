@@ -3,6 +3,14 @@
   "version": "1.0.0",
   "description": "Wireless Network Traffic Monitoring and Rule-based Alerting System - Database Schema & Models",
   "main": "models/index.js",
+  "scripts": {
+    "test": "node tests/run_all.js",
+    "test:e1": "node tests/test_e1.js",
+    "test:e2": "node tests/test_e2.js",
+    "test:e3": "node tests/test_e3.js",
+    "test:e4": "node tests/test_e4.js",
+    "test:e2e": "node tests/test_e2e.js"
+  },
   "keywords": [
     "network-monitoring",
     "syslog",
