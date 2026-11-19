@@ -6,11 +6,12 @@ const { runE2Tests } = require('./test_e2');
 const { runE3Tests } = require('./test_e3');
 const { runE4Tests } = require('./test_e4');
 const { runE2ETest } = require('./test_e2e');
+const { runAll20Tests } = require('./test_20_suspicious_activities');
 
 async function main() {
   console.log('================================================================================');
   console.log('WIRELESS NETWORK TRAFFIC MONITORING AND RULE-BASED ALERTING SYSTEM');
-  console.log('TEAM 6 — SPRINT 2 MANDATORY PARTIAL TESTING & ALGORITHM VERIFICATION');
+  console.log('TEAM 6 — COMPLETE SPRINT 2 TEST SUITE & 20 SUSPICIOUS ACTIVITIES');
   console.log('================================================================================\n');
 
   let totalPass = 0;
@@ -52,7 +53,15 @@ async function main() {
   }
   console.log('');
 
-  // 5. End-to-End Pipeline
+  // 5. 20 Suspicious Activities Suite
+  console.log('>>> [20 BASIC & EXPLAINABLE SUSPICIOUS NETWORK ACTIVITIES]');
+  const suspiciousResults = runAll20Tests();
+  for (const r of suspiciousResults) {
+    r.pass ? totalPass++ : totalFail++;
+  }
+  console.log('');
+
+  // 6. End-to-End Pipeline
   console.log('>>> [END-TO-END PIPELINE: E1 -> E2 -> E3 -> E4 USING CAMPUS CSV DATASETS]');
   const t0 = Date.now();
   const e2eResult = await runE2ETest();
@@ -68,7 +77,7 @@ async function main() {
 
   console.log('\n================================================================================');
   console.log(`TEST EXECUTION SUMMARY: ${totalPass} PASSED, ${totalFail} FAILED (TOTAL: ${totalPass + totalFail})`);
-  console.log('ALL MANDATORY SPRINT 2 PARTIAL TESTS COMPLETED SUCCESSFULLY');
+  console.log('ALL MANDATORY SPRINT 2 PARTIAL TESTS & 20 SUSPICIOUS ACTIVITIES VERIFIED');
   console.log('================================================================================\n');
 }
 

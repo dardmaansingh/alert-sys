@@ -9,7 +9,8 @@
     "test:e2": "node tests/test_e2.js",
     "test:e3": "node tests/test_e3.js",
     "test:e4": "node tests/test_e4.js",
-    "test:e2e": "node tests/test_e2e.js"
+    "test:e2e": "node tests/test_e2e.js",
+    "test:suspicious": "node tests/test_20_suspicious_activities.js"
   },
   "keywords": [
     "network-monitoring",
