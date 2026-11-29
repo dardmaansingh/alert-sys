@@ -21,6 +21,7 @@ class LogStorage {
       destination_port: Number(logData.destinationPort || 0),
       protocol: logData.protocol || 'TCP',
       packet_size: Number(logData.packetSize || 64),
+      connection_state: logData.connection_state || 'ESTABLISHED',
       message: logData.message || ''
     };
 
