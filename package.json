@@ -4,6 +4,9 @@
   "description": "Wireless Network Traffic Monitoring and Rule-based Alerting System - Database Schema & Models",
   "main": "models/index.js",
   "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000",
     "test": "node tests/run_all.js",
     "test:e1": "node tests/test_e1.js",
     "test:e2": "node tests/test_e2.js",
@@ -23,6 +26,10 @@
   "author": "Team 6",
   "license": "ISC",
   "dependencies": {
-    "mongoose": "^8.0.0"
+    "lucide-react": "^1.82.0",
+    "mongoose": "^8.0.0",
+    "next": "^14.2.35",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
   }
 }
