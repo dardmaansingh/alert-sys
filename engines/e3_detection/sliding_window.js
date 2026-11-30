@@ -2,6 +2,7 @@
 // Hash Map (IP -> Deque) with amortized O(1) eviction of expired timestamps
 
 const { Deque } = require('./deque');
+const unusedvariable = 10;
 
 class SlidingWindowManager {
   constructor() {
