@@ -1,15 +1,7 @@
 # Wireless Network Traffic Monitoring and Rule-Based Alerting System
 
 **Department of Computer Science and Engineering**  
-**Team 6 — Hybrid SDLC Sprint 2 Implementation & Mandatory Partial Testing**  
-- **E1**: Network Traffic Collection Engine (Vaidehi Hegde — `01FE24BCS081`)
-- **E2**: Multi-Threaded Log Processing Engine (Hadiya S — `01FE24BCS256`)
-- **E3**: Rule-Based Analysis & Alerting Engine (Smita — `[Smita's SRN]`)
-- **E4**: Log & Alert Management Engine (Dardmaan Singh — `01FE24BCS087`)
 
----
-
-## 1. Directory Structure
 
 ```text
 alert-sys/
